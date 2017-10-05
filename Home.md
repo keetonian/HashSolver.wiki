@@ -15,15 +15,15 @@ September 15, 2017: Hashing approaches, Power of 2 vs LSH. [Slides](https://docs
 ## Papers 
 
 * [DNA Alignment Algorithms](docs/AlignmentAlgorithms.md)
-** Hash-based
-** BWT-based
+  * Hash-based
+  * BWT-based
 * [Current Hardware Papers](docs/HardwarePapers.md)
-** Accelerator Chips
-** FPGA implementations
+  * Accelerator Chips
+  * FPGA implementations
 * [DNA Sequencing Overview](docs/Sequencing.md)
 * [DNA Sequencing Technologies](docs/SequencingTechnologies.md)
-** Next-Generation Sequencing (NGS)
-** Others
+  * Next-Generation Sequencing (NGS)
+  * Others
 * [Medical Implications of DNA Sequencing](docs/MedicalImplications.md)
 * [Hashing Papers](docs/Hashing.md)
 

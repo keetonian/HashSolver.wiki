@@ -4,7 +4,7 @@ The goal of this project is to create a hardware accelerator to increase DNA ali
 
 ## [Daily Progress Report](docs/Progress.md) 
 
-## [Paper Outline](docs/PaperOutline.md)
+## [Paper Outline](docs/Paper-Outline.md)
 
 # Background Reading 
 
